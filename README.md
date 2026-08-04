@@ -1,4 +1,4 @@
-# Mobile-App-Development (gullapplication)
+# Jetpack Compose Practice
 
 A Jetpack Compose practice repo. Each `.kt` file is a standalone demo of one Compose component or concept — this is not an app with a real user flow. `MainActivity.kt` is just the switchboard: it wires the theme and calls whichever demo is currently uncommented in `setContent {}`.
 
